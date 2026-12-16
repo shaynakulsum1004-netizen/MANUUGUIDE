@@ -1,0 +1,737 @@
+{
+ "campus": {
+  "name": "Maulana Azad National Urdu University",
+  "lat": 17.4267,
+  "lng": 78.3619,
+  "address": "Gachibowli, Hyderabad, Telangana 500032"
+ },
+ "buildings": [
+  {
+   "id": "gate",
+   "name": "Bab-e-Ilm (Main Entrance Gate)",
+   "short": "Main Gate",
+   "cat": "Landmark",
+   "lat": 17.429437,
+   "lng": 78.361984,
+   "plus": "C9H6+QQH",
+   "hours": "Daily 00:00-24:00",
+   "note": "Primary campus gateway. Open 24 hours, all days.",
+   "address": "Urdu University Rd, Telecom Nagar, Gachibowli 500032",
+   "floors": 1,
+   "size": [
+    26,
+    8
+   ],
+   "kind": "gate",
+   "gname": "Bab-e-Ilm (Main Entrance Gate)"
+  },
+  {
+   "id": "adm",
+   "name": "Admin Building",
+   "short": "Admin",
+   "cat": "Admin",
+   "lat": 17.426914,
+   "lng": 78.361451,
+   "plus": "C9H7+22W",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed.",
+   "address": "Weaker Section Colony, MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    34,
+    20
+   ],
+   "tenants": [
+    "Vice-Chancellor's Office",
+    "Registrar",
+    "Examination Branch",
+    "Admissions"
+   ],
+   "gname": "Admin Building, MANUU",
+   "rot": -9
+  },
+  {
+   "id": "slli",
+   "name": "SLLI Academic Block",
+   "short": "SLLI",
+   "cat": "Academic",
+   "lat": 17.427637,
+   "lng": 78.363016,
+   "plus": "C9H7+362",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Near the Admin Building. Sat–Sun closed.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    34,
+    18
+   ],
+   "school": "School of Languages, Linguistics & Indology",
+   "dean": "Prof. Gulfishan Habeeb",
+   "email": "dean.languages@manuu.edu.in",
+   "phone": "040-23008361",
+   "depts": [
+    "Arabic",
+    "English",
+    "Hindi",
+    "Persian & Central Asian Studies",
+    "Translation Studies",
+    "Urdu"
+   ],
+   "tenants": [
+    "Centre for Urdu Culture Studies",
+    "Centre for Promotion of Knowledge in Urdu"
+   ]
+  },
+  {
+   "id": "sass",
+   "name": "SASS Academic Building",
+   "short": "SASS",
+   "cat": "Academic",
+   "lat": 17.426318,
+   "lng": 78.362926,
+   "plus": "C9G7+845",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Opposite the Open Lawn. Sat–Sun closed.",
+   "address": "Weaker Section Colony, MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    36,
+    18
+   ],
+   "school": "School of Arts & Social Sciences",
+   "dean": "Prof. P. H. Mohammad",
+   "email": "dean.sass@manuu.edu.in",
+   "phone": "040-23008327",
+   "depts": [
+    "Economics",
+    "History",
+    "Islamic Studies",
+    "Political Science",
+    "Public Administration",
+    "Social Work",
+    "Sociology",
+    "Women Education"
+   ],
+   "tenants": [
+    "Al-Beruni Centre for the Study of Social Exclusion & Inclusive Policy"
+   ],
+   "rot": 90
+  },
+  {
+   "id": "sci",
+   "name": "School of Sciences Block",
+   "short": "Sciences",
+   "cat": "Academic",
+   "lat": 17.425248,
+   "lng": 78.365651,
+   "plus": "C9G7+57M",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    30,
+    18
+   ],
+   "school": "School of Sciences",
+   "dean": "Prof. H. Aleem Basha",
+   "email": "dean.sciences@manuu.edu.in",
+   "phone": "040-23008312",
+   "depts": [
+    "Mathematics",
+    "Vocational Studies & Skill Development",
+    "Botany",
+    "Chemistry",
+    "Physics",
+    "Zoology"
+   ],
+   "rot": -29
+  },
+  {
+   "id": "deccan",
+   "name": "H.K. Sherwani Centre for Deccan Studies",
+   "short": "Deccan Studies",
+   "cat": "Research",
+   "lat": 17.428828,
+   "lng": 78.361156,
+   "plus": "C9G7+652",
+   "hours": "",
+   "note": "Interdisciplinary research on Deccan history, culture and heritage. Hours not listed; follow school hours unless told otherwise.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 2,
+   "size": [
+    18,
+    14
+   ],
+   "rot": 102
+  },
+  {
+   "id": "csit",
+   "name": "CS & IT / Polytechnic Block",
+   "short": "CS & IT",
+   "cat": "Academic",
+   "lat": 17.42422,
+   "lng": 78.365213,
+   "plus": "C9F7+GV8",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed. Also houses the Residential Coaching Academy (RCA).",
+   "address": "Khajaguda, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    40,
+    31
+   ],
+   "school": "School of Technology",
+   "dean": "Prof. Abdul Wahid",
+   "email": "dean.csit@manuu.edu.in",
+   "phone": "040-23008367",
+   "depts": [
+    "Computer Science & IT",
+    "MANUU Polytechnic (Hyderabad Campus)"
+   ],
+   "tenants": [
+    "Residential Coaching Academy (RCA) – UPSC & competitive exams"
+   ],
+   "gname": "Department of CS & IT",
+   "rot": 70
+  },
+  {
+   "id": "engg",
+   "name": "Engineering & Tech Wing",
+   "short": "Engineering",
+   "cat": "Academic",
+   "lat": 17.425549,
+   "lng": 78.365254,
+   "plus": "C9F7+FW6",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed. Shown beside the CS & IT block (pins are ~15 m apart on Maps).",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    35,
+    32
+   ],
+   "school": "School of Engineering & Technology",
+   "dean": "Prof. Pradeep Kumar (I/c)",
+   "email": "pradeep@manuu.edu.in",
+   "phone": "040-23008413",
+   "depts": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engineering",
+    "Information Technology"
+   ],
+   "rot": 147
+  },
+  {
+   "id": "scbm",
+   "name": "SCBM Building",
+   "short": "SCBM",
+   "cat": "Academic",
+   "lat": 17.42577,
+   "lng": 78.364755,
+   "plus": "C9G7+984",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    34,
+    33
+   ],
+   "school": "School of Commerce & Business Management",
+   "dean": "Prof. Mohd. Razaullah Khan",
+   "email": "dean.bmc@manuu.edu.in",
+   "phone": "040-23120600 (Extn 3410)",
+   "depts": [
+    "Management & Commerce"
+   ],
+   "rot": -29
+  },
+  {
+   "id": "edu",
+   "name": "Education & Training Block",
+   "short": "Education",
+   "cat": "Academic",
+   "lat": 17.423574,
+   "lng": 78.367304,
+   "plus": "C9G7+C4X",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    46,
+    37
+   ],
+   "school": "School of Education & Training",
+   "dean": "Prof. Mohd. Moshahid",
+   "email": "dean.education@manuu.edu.in",
+   "phone": "040-23008450",
+   "depts": [
+    "Education & Training",
+    "MANUU Model School (Hyderabad)"
+   ],
+   "tenants": [
+    "Centre for Professional Development of Urdu Medium Teachers (CPDUMT)"
+   ],
+   "rot": 153
+  },
+  {
+   "id": "sjmc",
+   "name": "SJMC & IMC Complex",
+   "short": "SJMC & IMC",
+   "cat": "Academic",
+   "lat": 17.425869,
+   "lng": 78.364213,
+   "plus": "C9G6+8X5",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Sat–Sun closed.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    34,
+    18
+   ],
+   "school": "School of Journalism & Mass Communication",
+   "dean": "Prof. Ehtesham Ahmad Khan",
+   "email": "dean.mcj@manuu.edu.in",
+   "phone": "040-23008354 / 8455",
+   "depts": [
+    "Mass Communication & Journalism"
+   ],
+   "tenants": [
+    "Instructional Media Centre (IMC) – SWAYAM content production",
+    "UGC-MMTTC (HRDC) – faculty development"
+   ],
+   "rot": -14
+  },
+  {
+   "id": "law",
+   "name": "MANUU Law School",
+   "short": "Law School",
+   "cat": "Academic",
+   "lat": 17.425962,
+   "lng": 78.365941,
+   "plus": "C9G6+9P6",
+   "hours": "Mon-Fri 09:00-17:00",
+   "note": "Open 9:00 AM – 5:00 PM. Sat–Sun closed.",
+   "address": "Weaker Section Colony, Khajaguda, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    39,
+    39
+   ],
+   "school": "MANUU Law School",
+   "dean": "Prof. (Dr.) Tabrez Ahmad",
+   "email": "dean.law@manuu.edu.in",
+   "depts": [
+    "B.A. LL.B.",
+    "LL.B.",
+    "LL.M.",
+    "M.A. Legal Studies",
+    "Ph.D."
+   ],
+   "gname": "MANUU Law School",
+   "rot": 149
+  },
+  {
+   "id": "lib",
+   "name": "Saiyid Hamid Library (Central Library)",
+   "short": "Library",
+   "cat": "Study",
+   "lat": 17.425037,
+   "lng": 78.364016,
+   "plus": "C9G7+2J6",
+   "hours": "Daily 00:00-24:00",
+   "note": "Reading room open 24 hours. Circulation desk closes at 5:30 PM (Mon–Fri).",
+   "address": "Weaker Section Colony, Khajaguda, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    45,
+    31
+   ],
+   "sections": [
+    {
+     "name": "Reading room",
+     "hours": "Daily 00:00-24:00"
+    },
+    {
+     "name": "Circulation desk",
+     "hours": "Mon-Fri 09:00-17:30"
+    }
+   ],
+   "gname": "Saiyid Hamid Library (Central Library)",
+   "rot": -24
+  },
+  {
+   "id": "ibn",
+   "name": "Ibne Sina Health Centre",
+   "short": "Health Centre",
+   "cat": "Health",
+   "lat": 17.425362,
+   "lng": 78.361547,
+   "plus": "C9G6+4JV",
+   "hours": "Mon-Fri 09:00-20:00; Sat 09:00-16:00",
+   "note": "Sunday closed on Maps. 24×7 emergency care is available.",
+   "address": "Khajaguda, Hyderabad 500032",
+   "floors": 2,
+   "size": [
+    28,
+    16
+   ],
+   "sections": [
+    {
+     "name": "OPD",
+     "hours": "Mon-Fri 09:00-20:00; Sat 09:00-16:00"
+    },
+    {
+     "name": "Emergency care (24×7)",
+     "hours": "Daily 00:00-24:00"
+    }
+   ],
+   "gname": "Ibne Sina Health Centre MANUU"
+  },
+  {
+   "id": "uni",
+   "name": "Unani Health Centre",
+   "short": "Unani Centre",
+   "cat": "Health",
+   "lat": 17.425537,
+   "lng": 78.361703,
+   "plus": "C9G6+6M8",
+   "hours": "Tue,Fri 10:30-14:30",
+   "note": "Tuesday & Friday only. Maps lists 2:30 AM; the directory says 2:30 PM – confirm locally.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    18,
+    12
+   ],
+   "gname": "Unani Health Centre"
+  },
+  {
+   "id": "mess",
+   "name": "Hostel Mess (Boys & Girls)",
+   "short": "Hostel Mess",
+   "cat": "Food",
+   "lat": 17.424862,
+   "lng": 78.361019,
+   "plus": "C9F6+W9R",
+   "hours": "Daily 07:30-09:30; Daily 12:30-14:30; Daily 19:30-21:30",
+   "note": "Daily meals. Maps has no separate mess timings. Shown beside Boys Hostel 3 (same pin on Maps). Google Maps shows the mess at the same pin as Boys Hostel 3; confirm its exact roof in the Map editor.",
+   "address": "Hostel Zone, Boys Hostel 3 Rd, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    28,
+    16
+   ],
+   "sections": [
+    {
+     "name": "Breakfast",
+     "hours": "Daily 07:30-09:30"
+    },
+    {
+     "name": "Lunch",
+     "hours": "Daily 12:30-14:30"
+    },
+    {
+     "name": "Dinner",
+     "hours": "Daily 19:30-21:30"
+    }
+   ],
+   "gname": "Hostel Mess (Boys & Girls Hostels)",
+   "unplaced": true
+  },
+  {
+   "id": "caf",
+   "name": "MANUU Cafeteria (Canteen)",
+   "short": "Cafeteria",
+   "cat": "Food",
+   "lat": 17.426437,
+   "lng": 78.363797,
+   "plus": "C9G7+HGF",
+   "hours": "Closed",
+   "note": "Marked permanently closed on Google Maps.",
+   "address": "Weaker Section Colony, Khajaguda, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    20,
+    14
+   ],
+   "gname": "MANUU Cafeteria (Canteen)"
+  },
+  {
+   "id": "bh3",
+   "name": "Boys Hostel 3 (Shibli Nomani Hostel)",
+   "short": "Boys Hostel 3",
+   "cat": "Stay",
+   "lat": 17.427197,
+   "lng": 78.359174,
+   "plus": "C9F6+W9R",
+   "hours": "Daily 00:00-24:00",
+   "note": "Student residence. Open 24 hours.",
+   "address": "Boys Hostel 3 Rd, Weaker Section Colony, Hyderabad 500032",
+   "floors": 4,
+   "size": [
+    107,
+    27
+   ],
+   "gname": "Boys Hostel 3 (Shibli Nomani Hostel)",
+   "rot": -103
+  },
+  {
+   "id": "gh",
+   "name": "University Guest House",
+   "short": "Guest House",
+   "cat": "Stay",
+   "lat": 17.424163,
+   "lng": 78.360016,
+   "plus": "C9F6+M26",
+   "hours": "",
+   "note": "Accommodation for visiting faculty and official guests. Hours not listed on Maps.",
+   "address": "Weaker Section Colony, Khajaguda, Hyderabad 500032",
+   "floors": 2,
+   "size": [
+    26,
+    16
+   ],
+   "gname": "University Guest House MANUU"
+  },
+  {
+   "id": "cdoe",
+   "name": "CDOE (Distance & Online Education)",
+   "short": "CDOE",
+   "cat": "Admin",
+   "lat": 17.427129,
+   "lng": 78.362712,
+   "plus": "C9H6+V79",
+   "hours": "Mon-Fri 09:00-17:30",
+   "note": "Distance and online degree programmes.",
+   "address": "Gachibowli Campus",
+   "floors": 2,
+   "size": [
+    28,
+    16
+   ],
+   "phone": "040-23008314",
+   "rot": 76
+  },
+  {
+   "id": "cit",
+   "name": "CIT (Centre for Information Technology)",
+   "short": "CIT",
+   "cat": "Admin",
+   "lat": 17.423729,
+   "lng": 78.364842,
+   "plus": "C9H6+V49",
+   "hours": "Mon-Fri 09:30-17:30",
+   "note": "Campus IT infrastructure and network services.",
+   "address": "Urdu University Rd, Telecom Nagar, Gachibowli 500032",
+   "floors": 2,
+   "size": [
+    29,
+    23
+   ],
+   "gname": "CIT (Centre for Information Technology)",
+   "rot": 31
+  },
+  {
+   "id": "bh1",
+   "name": "Boys Hostel 1",
+   "short": "Boys Hostel 1",
+   "cat": "Stay",
+   "lat": 17.429664,
+   "lng": 78.359848,
+   "hours": "",
+   "note": "Student residence. MANUU lists four boys' hostels on the Hyderabad campus; the official name of this one is to be confirmed. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 4,
+   "size": [
+    36,
+    16
+   ],
+   "phone": "EPBX 4330 (Provost, Boys' Hostels)",
+   "email": "provostboys@manuu.edu.in",
+   "rot": -42
+  },
+  {
+   "id": "bh2",
+   "name": "Boys Hostel 2",
+   "short": "Boys Hostel 2",
+   "cat": "Stay",
+   "lat": 17.429044,
+   "lng": 78.360654,
+   "hours": "",
+   "note": "Student residence (name to be confirmed). Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 3,
+   "size": [
+    36,
+    16
+   ],
+   "phone": "EPBX 4330 (Provost, Boys' Hostels)",
+   "email": "provostboys@manuu.edu.in",
+   "rot": 159
+  },
+  {
+   "id": "bh4",
+   "name": "Boys Hostel 4",
+   "short": "Boys Hostel 4",
+   "cat": "Stay",
+   "lat": 17.424358,
+   "lng": 78.364322,
+   "hours": "",
+   "note": "Student residence (name to be confirmed). Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 4,
+   "size": [
+    39,
+    27
+   ],
+   "phone": "EPBX 4330 (Provost, Boys' Hostels)",
+   "email": "provostboys@manuu.edu.in",
+   "rot": -113
+  },
+  {
+   "id": "gh1",
+   "name": "Girls Hostel 1",
+   "short": "Girls Hostel 1",
+   "cat": "Stay",
+   "lat": 17.424738,
+   "lng": 78.361009,
+   "hours": "",
+   "note": "Student residence. MANUU lists two girls' hostels on the Hyderabad campus; the official name is to be confirmed. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 4,
+   "size": [
+    34,
+    22
+   ],
+   "phone": "EPBX 4340 (Provost, Girls' Hostels)",
+   "email": "provostgirls@manuu.edu.in",
+   "rot": 35
+  },
+  {
+   "id": "gh2",
+   "name": "Girls Hostel 2",
+   "short": "Girls Hostel 2",
+   "cat": "Stay",
+   "lat": 17.423691,
+   "lng": 78.36162,
+   "hours": "",
+   "note": "Student residence (name to be confirmed). Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 4,
+   "size": [
+    43,
+    23
+   ],
+   "phone": "EPBX 4340 (Provost, Girls' Hostels)",
+   "email": "provostgirls@manuu.edu.in",
+   "rot": -146
+  },
+  {
+   "id": "aud",
+   "name": "University Auditorium",
+   "short": "Auditorium",
+   "cat": "Facility",
+   "lat": 17.427039,
+   "lng": 78.362891,
+   "hours": "",
+   "note": "Listed among campus facilities by third-party sites – confirm name and timings locally. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 2,
+   "size": [
+    17,
+    6
+   ],
+   "rot": -24
+  },
+  {
+   "id": "sem",
+   "name": "Seminar & Conference Halls",
+   "short": "Seminar Hall",
+   "cat": "Facility",
+   "lat": 17.4267,
+   "lng": 78.3619,
+   "hours": "",
+   "note": "Listed among campus facilities – confirm location and booking rules locally. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "unplaced": true,
+   "floors": 2,
+   "size": [
+    28,
+    18
+   ]
+  },
+  {
+   "id": "gym",
+   "name": "Gymnasium & Sports",
+   "short": "Gym",
+   "cat": "Facility",
+   "lat": 17.428375,
+   "lng": 78.360448,
+   "hours": "",
+   "note": "Directorate of Physical Education & Sports facilities – confirm timings locally. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    30,
+    20
+   ]
+  },
+  {
+   "id": "bank",
+   "name": "Bank Branch & ATM",
+   "short": "Bank / ATM",
+   "cat": "Facility",
+   "lat": 17.429094,
+   "lng": 78.362092,
+   "hours": "",
+   "note": "Listed as the Oriental Bank of Commerce branch (now part of Punjab National Bank) and ATM – confirm the current branch name and hours locally. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    11,
+    12
+   ],
+   "rot": 70
+  },
+  {
+   "id": "post",
+   "name": "Post Office",
+   "short": "Post Office",
+   "cat": "Facility",
+   "lat": 17.429053,
+   "lng": 78.362081,
+   "hours": "",
+   "note": "Campus post office – confirm timings locally. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    11,
+    12
+   ],
+   "rot": -97
+  },
+  {
+   "id": "store",
+   "name": "Convenience Store",
+   "short": "Store",
+   "cat": "Facility",
+   "lat": 17.425849,
+   "lng": 78.360558,
+   "hours": "",
+   "note": "Campus convenience store and saloon – confirm timings locally. Exact position is not set yet – place it in the Admin map editor.",
+   "address": "MANUU Campus, Gachibowli, Hyderabad 500032",
+   "floors": 1,
+   "size": [
+    10,
+    8
+   ],
+   "rot": -166
+  }
+ ]
+}

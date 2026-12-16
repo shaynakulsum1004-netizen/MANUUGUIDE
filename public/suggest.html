@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Suggest a place or correction – MANUU Campus Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="home.css"><script src="suggest.js" defer></script></head><body>
+<header class="top"><a class="brand" href="/"><span class="logo">م</span><span><b>MANUU Campus Guide</b><small>Gachibowli, Hyderabad</small></span></a><nav><a href="map.html">3D map</a><a href="directory.html">Directory</a><a class="cta sm" href="suggest.html">Suggest a place</a></nav></header>
+<main class="wrap page"><h1>Help us improve the map</h1>
+<p class="lead2">Tell us about a building that is missing, a wrong name, a wrong pin or a timing that changed. Please include coordinates if you can. The campus administrator reviews every message before anything changes on the map.</p>
+<form id="f" class="form" novalidate>
+<label>What do you want to send?<select id="type"><option value="new">A place that is missing</option><option value="correction">A correction (name, pin or timings)</option><option value="review">Feedback about a place</option></select></label>
+<label id="bl" hidden>Which building?<select id="building"></select></label>
+<label id="nl">Place name <small>(write it exactly as it appears on Google Maps)</small><input id="name" maxlength="120" autocomplete="off"></label>
+<label>Coordinates <small>(optional but very helpful). On Google Maps, press and hold the spot (or right-click), then tap the numbers to copy them and paste here.</small><input id="coords" placeholder="17.425000, 78.364100" inputmode="decimal" autocomplete="off"></label>
+<div><button type="button" class="sbtn" id="here">📍 Use my current location</button> <span id="cmsg" class="msg" hidden></span></div>
+<label id="rl" hidden>Rating <small>(optional)</small><select id="rating"><option value="">No rating</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+<label>Details<textarea id="details" maxlength="1000" placeholder="What is it, where is it, what is wrong, what are the timings…"></textarea></label>
+<label>Your email or phone <small>(optional, only if you want a reply)</small><input id="contact" maxlength="120" autocomplete="off"></label>
+<div class="hp" aria-hidden="true"><label>Website<input id="website" tabindex="-1" autocomplete="off"></label></div>
+<div><button class="cta" style="border:0;cursor:pointer;font:inherit;font-weight:700" id="go">Send</button></div><p id="out" class="msg" hidden role="status"></p>
+</form></main></body></html>

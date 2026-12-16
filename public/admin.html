@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>MANUU Campus Guide – Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="admin.css"></head><body>
+<header><h1>Campus Guide – Administration</h1><p>Authorised staff only · <a href="/">Home page</a> · <a href="map.html" target="_blank">View map</a></p></header>
+<main>
+<div id="login" class="box" style="max-width:360px;display:none"><div class="ed"><label>Username<input id="u" autocomplete="username"></label>
+<label>Password<input id="p" type="password" autocomplete="current-password"></label><button class="btn p" id="go">Sign in</button><span class="err" id="e"></span></div></div>
+<div id="app" style="display:none">
+<div class="bar"><button class="btn p" id="save">Save changes</button><a class="btn p" href="admin-map.html" style="text-decoration:none">📍 Map editor (place buildings)</a><a class="btn" href="admin-suggestions.html" style="text-decoration:none">💬 Suggestions</a><button class="btn" id="add">+ Add building</button><button class="btn" id="out">Sign out</button><span id="msg"></span></div>
+<p class="help">Hours format: <code>Mon-Fri 09:00-17:30; Sat 09:00-13:00</code> · <code>Daily 00:00-24:00</code> · <code>Tue,Fri 10:30-14:30</code>. Type <code>Closed</code> for closed, leave blank if not listed (times are India time).
+Sections: one per line as <code>Name | hours</code>. Departments / Also here: one per line. Changes appear on the site immediately after saving.</p>
+<div class="grid" id="pl"></div></div>
+</main><script src="admin.js"></script></body></html>

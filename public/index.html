@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MANUU Campus Guide – Explore the campus in 3D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find any building at Maulana Azad National Urdu University, Hyderabad. 3D campus map, live open/closed timings, departments and walking directions.">
+<meta name="theme-color" content="#0b5d3b">
+<link rel="stylesheet" href="home.css">
+<script src="hours.js"></script>
+<script src="home.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><span class="logo">م</span><span><b>MANUU Campus Guide</b><small>Gachibowli, Hyderabad</small></span></a>
+  <nav><a href="#features">What you can do</a><a href="#how">How it works</a><a href="#quick">Quick find</a><a href="directory.html">Directory</a><a href="suggest.html">Suggest a place</a><a href="#faq">FAQ</a><a class="cta sm" href="map.html">Open map</a></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Maulana Azad National Urdu University</p>
+      <h1>Find your way around campus, in 3D.</h1>
+      <p class="lead">Tap any building to see what it is, whether it's open right now, who's inside, and how to get there from where you're standing. Made for students, visitors and staff.</p>
+      <div class="btns"><a class="cta" href="map.html">Open the 3D campus map</a><a class="ghost" href="map.html?cat=Stay">Hostels</a><a class="ghost" href="map.html?cat=Health">Health centres</a></div>
+      <p class="live" id="live" aria-live="polite">Checking what's open…</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 420 320"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14a06f"/><stop offset="1" stop-color="#0b5d3b"/></linearGradient></defs>
+        <polygon points="210,300 20,200 210,100 400,200" fill="#cfe3d6"/>
+        <g><polygon points="150,190 210,160 270,190 210,220" fill="#f1ece0"/><polygon points="150,190 210,220 210,270 150,240" fill="#d9d2c2"/><polygon points="210,220 270,190 270,240 210,270" fill="#bfb8a8"/></g>
+        <g><polygon points="70,170 110,150 150,170 110,190" fill="#f1ece0"/><polygon points="70,170 110,190 110,225 70,205" fill="#d9d2c2"/><polygon points="110,190 150,170 150,205 110,225" fill="#bfb8a8"/></g>
+        <g><polygon points="270,150 320,125 370,150 320,175" fill="url(#g)"/><polygon points="270,150 320,175 320,225 270,200" fill="#0e8a5f"/><polygon points="320,175 370,150 370,200 320,225" fill="#0a6b49"/></g>
+        <path d="M120 255 C170 225 220 250 262 205 S330 180 322 160" fill="none" stroke="#1a73e8" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 12"/>
+        <g transform="translate(322 112)"><path d="M0 0c-14 0-24 10-24 24 0 17 24 38 24 38s24-21 24-38C24 10 14 0 0 0z" fill="#e5483d"/><circle cy="24" r="9" fill="#fff"/></g>
+        <circle cx="120" cy="255" r="9" fill="#1a73e8" stroke="#fff" stroke-width="3"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="wrap sec">
+  <h2>What you can do here</h2>
+  <div class="cards">
+    <article><i>🏛️</i><h3>Explore a real 3D campus</h3><p>Rotate, tilt and zoom over satellite imagery with every building labelled. Tap a building and its details slide in.</p></article>
+    <article><i>🕘</i><h3>See what's open right now</h3><p>Every library, health centre, mess and office shows a live Open / Closed badge with closing time or next opening, in India time.</p></article>
+    <article><i>🧭</i><h3>Get directions</h3><p>Route on foot or by car from your current location, the Main Gate or any other building, drawn on the map with step-by-step instructions.</p></article>
+    <article><i>🔎</i><h3>Search departments</h3><p>Type "Botany", "Registrar" or "Persian" and jump straight to the right block, with the dean's contact details and phone numbers.</p></article>
+    <article><i>📱</i><h3>Works on your phone</h3><p>Designed for mobile as well as laptops. Share a building with a link so friends land on the same spot.</p></article>
+    <article><i>🌙</i><h3>Day and night</h3><p>Switch the whole map and the page to a dark night view, with windows that glow after dark.</p></article>
+  </div>
+</section>
+
+<section id="how" class="band"><div class="wrap sec">
+  <h2>How to use it</h2>
+  <ol class="steps">
+    <li><b>Open the map.</b> Press <a href="map.html">Open the 3D campus map</a>. No sign-up and nothing to install.</li>
+    <li><b>Find a place.</b> Tap a building on the map, or search and filter the list on the left (Academic, Hostels, Health, Food…).</li>
+    <li><b>Read the details.</b> The panel shows timings, departments, phone and email.</li>
+    <li><b>Get there.</b> Press <b>Directions</b>, allow location when your browser asks, and follow the blue line. No location? Start from the Main Gate or any building instead.</li>
+  </ol>
+  <p class="tip"><b>Controls:</b> drag to move · right-drag or two-finger twist to rotate · scroll or pinch to zoom · the moon button switches day/night.</p>
+</div></section>
+
+<section id="quick" class="wrap sec">
+  <h2>Quick find</h2>
+  <div class="quick" id="quick"></div>
+</section>
+
+<section id="faq" class="band"><div class="wrap sec">
+  <h2>Questions</h2>
+  <details><summary>Are the timings always correct?</summary><p>They are compiled from the campus directory and Google Maps listings, and updated by the campus administrator. Exams, holidays and special events can change hours, so please confirm locally for anything important.</p></details>
+  <details><summary>Why does it ask for my location?</summary><p>Only to draw a route from where you are. Your location is used in your browser to request the route and is not stored. You can decline and start from the Main Gate or any building.</p></details>
+  <details><summary>A building is missing or in the wrong place.</summary><p>The campus is still being mapped. Some buildings (such as certain hostels and facilities) are listed without a pin until their exact position is verified. Use the <a href="suggest.html">suggestion page</a> to tell us the place and its coordinates.</p></details>
+  <details><summary>Does it work offline or on slow internet?</summary><p>It needs a connection for the satellite imagery and routes. If imagery can't load, the map still works with simplified ground.</p></details>
+</div></section>
+
+<footer class="wrap foot">
+  <p>Timings are compiled from the campus directory and Google Maps listings. Please confirm locally before visiting.</p>
+  <p>Imagery © Esri, Maxar · Buildings and routing © OpenStreetMap contributors · <a href="suggest.html">Suggest a place or correction</a> · <a href="directory.html">Directory</a> · <a href="admin.html">Staff login</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MANUU Campus Guide – 3D Map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Interactive 3D campus map of Maulana Azad National Urdu University, Hyderabad: live open/closed status, timings, departments and walking directions.">
+<meta name="theme-color" content="#0b5d3b">
+<link rel="stylesheet" href="style.css">
+<script src="hours.js"></script>
+<script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/examples/jsm/":"/vendor/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app" class="list-open">
+  <div id="stage"><canvas id="gl" aria-label="3D campus map"></canvas><div id="labels"></div></div>
+
+  <aside id="side" aria-label="Campus places">
+    <div class="brand">
+      <a class="logo" href="/" title="Back to home page" aria-label="Home">م</a>
+      <div><h1>MANUU Campus Guide</h1><p><a href="/" class="hl">Home</a> · <a href="suggest.html" class="hl">Suggest a place</a> · Gachibowli, Hyderabad</p></div>
+    </div>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 104.5 10l5 5 1.5-1.5-5-5A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg>
+      <input id="q" type="search" placeholder="Search buildings, departments, centres…" autocomplete="off" aria-label="Search">
+      <kbd>/</kbd>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <label class="toggle"><input type="checkbox" id="openOnly"><span>Open now</span><em id="count"></em></label>
+    <details class="planner" id="planner"><summary>Plan a route between two places</summary>
+      <label>From<select id="pFrom"></select></label>
+      <label>To<select id="pTo"></select></label>
+      <div class="prow"><div class="seg" id="pMode" role="group" aria-label="Travel mode"><button data-m="foot" class="on">🚶 Walk</button><button data-m="car">🚗 Drive</button></div><button class="btn p" id="pGo">Show route</button></div>
+    </details>
+    <ul id="list" class="list"></ul>
+    <p class="note">Timings are compiled from the campus directory and Google Maps listings. Please confirm locally before visiting.</p>
+  </aside>
+
+  <aside id="panel" aria-live="polite" aria-label="Building details" hidden></aside>
+
+  <div class="tools" role="toolbar" aria-label="Map controls">
+    <button id="bList" class="tb only-m" title="Places" aria-label="Show places list"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg></button>
+    <button id="bLoc" class="tb" title="My location" aria-label="Show my location"><svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 3A9 9 0 0013 3.1V1h-2v2.1A9 9 0 003.1 11H1v2h2.1A9 9 0 0011 20.9V23h2v-2.1A9 9 0 0020.9 13H23v-2zM12 19a7 7 0 110-14 7 7 0 010 14z"/></svg></button>
+    <button id="bNorth" class="tb" title="Reset north" aria-label="Reset north"><svg id="compass" viewBox="0 0 24 24"><path d="M12 2l4 10h-8z" fill="#d2493d"/><path d="M12 22l-4-10h8z" fill="currentColor"/></svg></button>
+    <button id="bRotL" class="tb sm" title="Rotate left" aria-label="Rotate left">⟲</button>
+    <button id="bRotR" class="tb sm" title="Rotate right" aria-label="Rotate right">⟳</button>
+    <button id="bTilt" class="tb sm" title="Tilt" aria-label="Toggle tilt">⤢</button>
+    <button id="bIn" class="tb hide-m" title="Zoom in" aria-label="Zoom in">+</button>
+    <button id="bOut" class="tb hide-m" title="Zoom out" aria-label="Zoom out">−</button>
+    <button id="bHome" class="tb hide-m" title="Whole campus" aria-label="View whole campus"><svg viewBox="0 0 24 24"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"/></svg></button>
+    <button id="bNight" class="tb" title="Day / night" aria-label="Toggle day or night"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg></button>
+  </div>
+
+  <div id="hint" class="hint">Drag to move · right-drag / two-finger twist to rotate · scroll to zoom · tap a building</div>
+  <div id="toast" role="status"></div>
+  <div class="attr" id="attr">Imagery © Esri, Maxar · Buildings © OpenStreetMap contributors</div>
+  <div id="loading"><div class="spin"></div><span>Building the campus…</span></div>
+  <noscript><p style="padding:24px">This map needs JavaScript and WebGL.</p></noscript>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>MANUU Campus Guide – Map editor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="admin-map.css"></head><body>
+<header><div><h1>Map editor</h1><p>Place every building exactly on its real position · <a href="admin.html">Details editor</a> · <a href="map.html" target="_blank">View site</a></p></div>
+<div class="hb"><span id="msg"></span><button class="btn" id="help">How it works</button><button class="btn p" id="save">Save all changes</button></div></header>
+<div id="denied" hidden><p>Please sign in first on the <a href="admin.html">admin page</a>, then come back here.</p></div>
+<main id="app">
+  <aside id="left"><input id="f" type="search" placeholder="Filter buildings…" aria-label="Filter buildings"><label class="chk"><input type="checkbox" id="onlyUn"> Only buildings that need placing</label><ul id="list"></ul></aside>
+  <section id="mapwrap"><canvas id="cv"></canvas>
+    <div class="zoom"><button class="btn" id="zi" aria-label="Zoom in">+</button><button class="btn" id="zo" aria-label="Zoom out">−</button><button class="btn" id="zc" aria-label="Centre on campus">⌂</button></div>
+    <div id="tip" class="tip"></div>
+    <div class="attr">Imagery © Esri, Maxar · Outlines © OpenStreetMap contributors</div></section>
+  <aside id="right"><div id="form"><p class="muted">Select a building on the left or on the map.</p></div></aside>
+</main>
+<dialog id="dlg"><h2>How to place a building</h2><ol>
+<li>Pick a building in the list (<span class="pill">needs placing</span> ones are at the top).</li>
+<li>If it has no pin yet, <b>click on its roof</b> on the satellite map.</li>
+<li><b>Drag</b> the coloured box to move it. Use <b>Rotation</b>, <b>Width</b> and <b>Depth</b> on the right until it covers the roof. Arrow keys nudge it 1 m (Shift = 5 m); Q / E rotate.</li>
+<li>Better: press <b>Pick real outline</b> and click the building's yellow outline. The 3D map then uses the real shape.</li>
+<li>Press <b>Save all changes</b>. The public map updates immediately.</li></ol>
+<p class="muted">Yellow lines are real building outlines from OpenStreetMap. If none appear, the server hasn't been able to download them yet (needs internet); you can still place boxes by hand.</p>
+<button class="btn p" id="dx">Got it</button></dialog>
+<script src="admin-map.js"></script></body></html>
