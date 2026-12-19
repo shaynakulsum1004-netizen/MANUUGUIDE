@@ -27,3 +27,11 @@ Free option: a free instance works but its disk is wiped on every restart/redepl
 - Test /suggest.html once, then check it in /admin-suggestions.html.
 - Back up `data.json` and `suggestions.json` from the disk now and then.
 - Share the public link; keep /admin.html private (it is not linked from anywhere except the home page footer "Staff login").
+
+## Vercel (uses a free Upstash Redis database for saving)
+Vercel has no permanent disk, so edits and suggestions are saved in Redis instead of files. The code switches automatically when the Redis keys exist.
+1. Push the project to GitHub, then vercel.com > Add New > Project > import the repo. Framework preset: Other, build command empty.
+2. Add the environment variables: ADMIN_USER, ADMIN_PASS_HASH, JWT_SECRET, NODE_ENV=production. (Do not set DATA_DIR.)
+3. Deploy once. Then open the project's **Storage** tab (or the Marketplace), add **Upstash > Redis**, choose the free plan, and connect it to this project. Vercel adds the keys (KV_REST_API_URL / KV_REST_API_TOKEN, or UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN) by itself.
+4. Redeploy (Deployments > ... > Redeploy). Open /api/health, then sign in at /admin.html, send a test from /suggest.html and check it appears in Suggestions.
+Notes: the first save copies the building data from the code into Redis; after that the database is the source of truth, so changes you make to data.json in GitHub no longer show up (use the admin panel). Login attempt limits are per server instance on Vercel, so use a long password.
