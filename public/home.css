@@ -49,3 +49,9 @@ summary{cursor:pointer;padding:14px 0;font-weight:600}details p{color:var(--mu);
 .tbl small{color:var(--mu);display:block}.pill{font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px;background:var(--sc);white-space:nowrap}.pill.open{color:var(--ok)}
 .dirbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.dirbar input{flex:1;min-width:200px;padding:10px 12px;border:1px solid var(--ln);border-radius:9px;font:inherit;background:var(--cd);color:var(--tx)}
 @media(max-width:700px){.two2{grid-template-columns:1fr}.tbl .hm{display:none}}
+/* clean Emergency button */
+details[style]{background:transparent;border:0;padding:0;margin:0}
+
+/* stop the top menu from wrapping */
+.top nav a{white-space:nowrap}
+@media(max-width:1000px){.top nav a:not(.cta){display:none}}
