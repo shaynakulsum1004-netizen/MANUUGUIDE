@@ -263,7 +263,7 @@ export function createCampus(canvas, labelsEl, cfg) {
     // match listed buildings to the footprint that contains (or is closest to) their pin
     const done = new Set(), cands = [];
     items.forEach(it => { if (!it.b.osm) return; const i = rings.findIndex(o => o.f.id === it.b.osm); if (i >= 0 && !claimed.has(i)) { claimed.add(i); done.add(it.b.id); replaceWithFootprint(it, rings[i].ring); matched++; } });
-    items.forEach(it => { if (it.b.kind === 'gate') return; const [x, z] = [it.pos.x, it.pos.z]; rings.forEach((o, i) => { const inside = pip(o.ring, x, z), d = inside ? 0 : distToRing(o.ring, x, z); if (d <= 28) cands.push({ it, i, d, area: Math.abs(polyArea(o.ring)) }); }); });
+    items.forEach(it => { if (it.b.kind === 'gate') return; const [x, z] = [it.pos.x, it.pos.z]; rings.forEach((o, i) => { const inside = pip(o.ring, x, z), d = inside ? 0 : distToRing(o.ring, x, z); if (inside) cands.push({ it, i, d, area: Math.abs(polyArea(o.ring)) }); }); });
     cands.sort((a, b) => a.d - b.d || b.area - a.area);
     cands.forEach(c => { if (done.has(c.it.b.id) || claimed.has(c.i)) return; const a = c.area; if (a < 40) return; done.add(c.it.b.id); claimed.add(c.i); replaceWithFootprint(c.it, rings[c.i].ring); matched++; });
     // everything else: neutral merged mass
